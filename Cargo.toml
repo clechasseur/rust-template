@@ -1,0 +1,21 @@
+[package]
+name = "rust-template-output"
+version = "0.1.0"
+edition = "2024"
+default-run = "rust-template-output"
+rust-version = "1.85.1"
+
+[features]
+test_feature_1 = []
+
+[dependencies]
+anyhow = "1.0.105"
+either = "1.19.0"
+reqwest = { version = "0.13.5", features = ["json"] }
+serde = "1.0.230"
+tokio = { version = "1.54.2", features = ["full"] }
+
+[dev-dependencies]
+serde = { version = "1.0.230", features = ["derive"] }
+serial_test = "4.0.1"
+wiremock = "0.6.5"
